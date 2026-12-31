@@ -1,10 +1,8 @@
 MIT License
 
-Copyright (c) 2026 bioodev
-Portions Copyright (c) 2025 Daniel (delineas/astro-framework-agents) — references/ base content
-Portions Copyright (c) 2026 Incluud (incluud/astro-agent-skills) — accessibility/review guidance
-Ideas adapted from oakoss/agent-skills (MIT) — common-mistakes table, shared island state
-
+Copyright (c) 2026 Enrique Fernández Mora (bioodev)
+Copyright (c) 2025 Daniel (delineas/astro-framework-agents)
+Copyright (c) 2026 Incluud (incluud/astro-agent-skills)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
